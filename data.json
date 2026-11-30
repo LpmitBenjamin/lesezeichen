@@ -3,6 +3,7 @@
   { "category": "Tools", "title": "Tools", "subtitle": "Tools", "url": "https://benjaminapi.netlify.app/", "icon": "activity" },
 
   { "category": "Zuhause", "title": "Server Handy", "subtitle": "192.168.178.62", "url": "http://192.168.178.62:8080", "icon": "folder-tree" },
+  { "category": "Zuhause", "title": "Server Samsung", "subtitle": "192.168.178.71", "url": "http://192.168.178.71:8080", "icon": "folder-tree" },
   { "category": "Zuhause", "title": "Server Tablet", "subtitle": "192.168.178.60", "url": "http://192.168.178.60:8080", "icon": "folder-tree" },
 
   { "category": "Router", "title": "Tenda Wi-Fi", "subtitle": "Router Setup", "url": "http://192.168.0.1", "icon": "router" },
